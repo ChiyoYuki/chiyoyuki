@@ -31,7 +31,7 @@
 #### Part 2
 
 - [ ] [Linear Algebra](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)
-- [ ] Abstract Algebra
+- [x] Abstract Algebra
 - [x] Elementary Number Theory
 - [ ] [Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)
 - [x] Basic Topology
