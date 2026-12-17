@@ -37,7 +37,7 @@
 - [x] Basic Topology
 - [x] Real Analysis
 - [x] Functional Analysis
-- [ ] Stochastic Process
+- [x] Stochastic Process
 
 ### [About me?](https://chiyoyuki.uk/about/)
 
