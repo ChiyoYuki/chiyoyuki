@@ -39,7 +39,7 @@
 - [x] Functional Analysis
 - [x] Stochastic Process
 
-### [About me?](https://chiyoyuki.uk/about/)
+### [About me?](https://blog.chiyo.uk/about/)
 
 半死不死的预备三和大神
 
